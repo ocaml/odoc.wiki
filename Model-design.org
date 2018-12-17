@@ -211,7 +211,7 @@
 
 ***** Resolving references
 
-    References are resolved during linking. Since forward references that cross module
+    References are resolved during linking. Since forward references that cross package
     boundaries must name the destination package explicitly, any legal destination of
     a reference will be "compiled" before the linking step.
 
