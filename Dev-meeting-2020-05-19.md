@@ -13,7 +13,7 @@ Present:
 - Leo White (@lpw25)
 - Jules Aguillon (@julow)
 
-Anton (@antron) is stepping down as the current maintainer of Odoc,
+Anton (@antron) is stepping down as the current chief maintainer of Odoc,
 and Jon Ludlam (@jonludlam) will take over.
 
 Current state of odoc
@@ -251,7 +251,7 @@ without success.
 
 
 Actions:
-- @avsm to post on discuss about plans for odoc
+- @avsm to post on discuss about plans for replacing ocamldoc plugins
 - @avsm to investigate odig issue on docs.mirage.io
 - @jonludlam to start a definitive list of what's required to replace ocamldoc
 - @jonludlam to cherry-pick 4.11 fix onto 1.5 release branch and make release
