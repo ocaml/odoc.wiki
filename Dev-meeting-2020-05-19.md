@@ -1,6 +1,8 @@
 Minutes of Odoc meeting 19/5/20
 ===============================
 
+First dev meeting, concentrating on roadmap to replace ocamldoc.
+
 Present:
 - Jon Ludlam (@jonludlam)
 - Anil Madhavapeddy (@avsm)
