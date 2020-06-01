@@ -8,3 +8,11 @@ Previous actions
 - @avsm to add toplevel support to merlin's roadmap
 - @jonludlam to find out status of dune build @doc supporting external libs
 - @lpw25 to dig out the branches relevant to --keep-code
+
+Status report
+-------------
+
+@jonludlam to report on the status of the new model
+- includes
+- memory issues
+
