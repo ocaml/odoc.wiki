@@ -51,6 +51,10 @@ https://github.com/lpw25/doc-ock/tree/uses
 
 Most of the work is in read_cmt - a particular difficulty is in matching the definitions in the mli files to the ml files.
 
+Issues bot
+----------
+It was agreed that the issue bot has done an excellent job of culling a large number of inactive issues, but that it was a little aggressive now. @jonludlam tasked with calming it down.
+
 Indexes
 -------
 The question about indexes came up while reviewing issues that need fixing for the milestone. Ocamldoc produces index files with links to all of the modules, types, etc that it knows about. @lpw25 pointed out that these are less useful when you've got search. @drup mentioned that the `{!indexlist}` constructs are useful for presentations. These constructs like this are more useful than the hard-coded index of different items that ocamldoc current produces.
@@ -65,6 +69,7 @@ Actions
 - @jonludlam to find out status of dune build @doc supporting external libs
 - @avsm to post on discuss about plans for replacing ocamldoc plugins
 - @jonludlam to release 1.5.1 with OCaml 4.11 support
+- @jonludlam to soothe issue bot
 
 Next meeting
 ------------
