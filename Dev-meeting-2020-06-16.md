@@ -18,7 +18,7 @@ carried forward:
 
 ## New model PR created
 
-@jonludlam reported that the pull request for the new model has been created. There was some discussion about who might be able to review it. @trefis suggested @lpw25 might be best placed, but pointed out that the original had no review. @jonludlam suggested that it might be useful to publish docs created with this branch somewhere so that comparisons could be made, and also to point out some of the documentation that has been made for the new model -- where any documentation at all is better than none!
+@jonludlam reported that the pull request for the new model has been created (https://github.com/ocaml/odoc/pull/439). There was some discussion about who might be able to review it. @trefis suggested @lpw25 might be best placed, but pointed out that the original had no review. @jonludlam suggested that it might be useful to publish docs created with this branch somewhere so that comparisons could be made, and also to point out some of the documentation that has been made for the new model -- where any documentation at all is better than none!
 
 @Julow has completed work on the references, which has been incorporated into the model PR already.
 
