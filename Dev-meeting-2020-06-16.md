@@ -4,13 +4,11 @@ Present
 
 Previous actions
 ----------------
-- @jonludlam to release 1.5.1 with OCaml 4.11 support
-  Done
-- @jonludlam to calm the issue bot
-  Done. Issues marked as stale after 1 year of inactivity now.
+Completed:
+- @jonludlam to release 1.5.1 with OCaml 4.11 support -- Done
+- @jonludlam to calm the issue bot -- Done. Issues marked as stale after 1 year of inactivity now.
 
-carried forward:
-
+Carried forward:
 - @avsm to investigate odig issue on docs.mirage.io
 - @avsm to add toplevel support to merlin's roadmap
 - @jonludlam to find out status of dune build @doc supporting external libs
