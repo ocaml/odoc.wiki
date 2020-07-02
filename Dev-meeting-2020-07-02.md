@@ -3,7 +3,7 @@
 Attending:
 - @jonludlam
 - @Octachron
-- @Jules
+- @Julow
 - @lpw25
 - @trefis
 - @avsm
