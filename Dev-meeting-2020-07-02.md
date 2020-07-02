@@ -75,9 +75,9 @@ Not many large issues remain - mainly driving the build of the manual. @Octachro
 
 ### Other issues
 
-@lpw25 pointed out that there is a bit of a mess over mld files, and more generally about the hierarchy of
-packages (which odoc doesn't directly care about, it's just a tag given to a bunch of libraries). Odig works at the opam level not the ocamlfind level, which, as pointed out above, isn't a great way to do it. Odig has
-several heuristics to deal with the ambiguities.
+@lpw25 pointed out that there is a bit of a mess over mld files, and more generally about the hierarchy of packages (which odoc doesn't directly care about, it's just a tag given to a bunch of libraries). Odig works at the opam level not the ocamlfind level, which, as pointed out above, isn't a great way to do it. Odig has several heuristics to deal with the ambiguities.
+
+@avsm points out the virtually useless package page, which just contains links to the entry points for each library. @lpw25 pointed out that this is where a hand-written package-level document should exist. If such a file does not exist, we could get rid and link directly from the package list possibly.
 
 @jonludlam to write up a proposal for what to do with this.
 
