@@ -5,6 +5,9 @@ Attending:
 - @Octachron
 - @Jules
 - @lpw25
+- @trefis
+- @avsm
+- @Drup
 
 Actions from previous meeting
 -----------------------------
