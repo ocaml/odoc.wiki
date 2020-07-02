@@ -85,4 +85,8 @@ Not many large issues remain - mainly driving the build of the manual. @Octachro
 @jonludlam to write up a proposal for what to do with this.
 
 
+Next meeting
+------------
+
+16/07/20 10am
 
