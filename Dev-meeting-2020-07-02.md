@@ -14,10 +14,17 @@ Agenda
 ### Progress report of ongoing activities
 
 - Model rewrite
+
+PR: https://github.com/ocaml/odoc/pull/439
+
 - LaTeX backend
+
+PR: https://github.com/ocaml/odoc/pull/441
+
 - Memory usage
 
 ### Reference driver
 
+It will be useful to have a 'reference driver' to show how odoc should be invoked, especially as that will be changing in the near future.
 
 
