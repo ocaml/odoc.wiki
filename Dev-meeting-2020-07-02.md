@@ -85,7 +85,7 @@ Not many large issues remain - mainly driving the build of the manual. @Octachro
 Example of the main page of packages:
 [[images/yaml-package.png]]
 
-Example of what you get when you click on `yaml`
+Example of what you get when you click on `yaml`:
 [[images/yaml-libraries.png]]
 
 
