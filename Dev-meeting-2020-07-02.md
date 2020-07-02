@@ -82,8 +82,10 @@ Not many large issues remain - mainly driving the build of the manual. @Octachro
 
 @avsm points out the virtually useless package page, which just contains links to the entry points for each library. @lpw25 pointed out that this is where a hand-written package-level document should exist. If such a file does not exist, we could get rid and link directly from the package list possibly.
 
+Example of the main page of packages:
 [[images/yaml-package.png]]
 
+Example of what you get when you click on `yaml`
 [[images/yaml-libraries.png]]
 
 
