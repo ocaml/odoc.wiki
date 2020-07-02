@@ -13,8 +13,8 @@ Actions from previous meeting
 @jonludlam to take over
 
 - @avsm to add toplevel support to merlin's roadmap
-Lots of discussion about editor support for code fragments inside comments - should we have external files that are included, or should merlin understand toplevel fragments in
-comments? @avsm on the side of including external files, @lpw25 mentions that lots of people in JS write toplevel expect-style tests. @lpw25 points out that mdx can now support testing of code fragments inside of comments in mli files:
+
+Lots of discussion about editor support for code fragments inside comments - should we have external files that are included, or should merlin understand toplevel fragments in comments? @avsm suggests including external files, @lpw25 mentions that lots of people in JS write toplevel expect-style tests. @lpw25 points out that mdx can now support testing of code fragments inside of comments in mli files:
 
 https://github.com/realworldocaml/mdx/pull/206
 
@@ -30,7 +30,7 @@ Not done
 
 - @avsm to post on discuss about plans for replacing ocamldoc plugins
 
-@jonludlam to take this one on
+@jonludlam to take this one on.
 
 Agenda
 ------
@@ -41,34 +41,45 @@ Agenda
 
 PR: https://github.com/ocaml/odoc/pull/439
 
-merge this - with 'slow=false' off.
+@lpw25: Review will be a while yet, but done some more testing, though hitting what's probably a compiler bug in compaction. Memory usage related to an early optimisation attempt that turned on eager evaluation when loading external roots. This is causing 75% of all allocations, and should be disabled.
+
+@jonludlam: some other work being delayed while this is reviewed, suggest merging now and reviewing in master as, being a complete replacement, it's just as easy to review once it has merged. All agreed.
 
 - LaTeX backend
 
 PR: https://github.com/ocaml/odoc/pull/441
 
-works well to build the standard library, needs some testing on
-other libraries.
+Works well to build the standard library, needs some testing on other libraries. Needs a little tidying but then can be merged.
 
 - Memory usage
 
-
+@Jules reported doing some testing of memory usage, found the 'eager' issue, but no other obvious low-hanging fruit.
 
 ### Reference driver
 
 It will be useful to have a 'reference driver' to show how odoc should be invoked, especially as that will be changing in the near future.
 
+There was discussion about linking - odoc should be invoked to determine 'packages' to include during linking - this will be more obviously required when there is syntax for having cross-package links.
+
+There was then some discussion about exactly what a package means. There are opam packages, dune packages and ocamlfind packages, and all of them differ slightly. There is consensus that the opam definition should not be the thing - @avsm reports that dune is likely to put in a back-link from the dune-project file to the opam package it came from, rather than having opam declare what ocamlfind/dune packages it contains.
+
+### docs.ocaml.org
+
+@jonludlam reported some experiments related to the driver above to do with generating a docs.ocaml.org site with multiple versions of packages. The tricky thing is that a package version does not exactly specify what documentation will be generated, as it may include types/modules/others from other packages that are dependent  on _that_ packages version.
+
+@lpw25 suggests the solution is to generate a hash of the dependent package versions - this will be less precise than than looking at the individual module level but it should be correct.
+
 ### Replacing ocamldoc
 
-Driving the build of the manual
+Not many large issues remain - mainly driving the build of the manual. @Octachron has been working on this, but it's currently not a great experience.
 
-mld files / drivers mess - 2 level hierarchy vs flat
+### Other issues
 
-odig works at the opam level not the ocamlfind level
+@lpw25 pointed out that there is a bit of a mess over mld files, and more generally about the hierarchy of
+packages (which odoc doesn't directly care about, it's just a tag given to a bunch of libraries). Odig works at the opam level not the ocamlfind level, which, as pointed out above, isn't a great way to do it. Odig has
+several heuristics to deal with the ambiguities.
 
-package -> library
-
-@jonludlam to write up packages/libraries/everything
+@jonludlam to write up a proposal for what to do with this.
 
 
 
