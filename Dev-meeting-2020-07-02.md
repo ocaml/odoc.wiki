@@ -95,5 +95,6 @@ Example of what you get when you click on `yaml`:
 Next meeting
 ------------
 
-16/07/20 10am
+~~16/07/20 10am~~
+23/07/20 10am
 
