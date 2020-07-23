@@ -1,0 +1,21 @@
+## Actions from previous meeting
+
+- @avsm to investigate odig issue on docs.mirage.io @jonludlam to take over
+Not done
+- @jonludlam to find out status of dune build @doc supporting external libs
+Not done
+- @jonludlam to post on discuss about plans for replacing ocamldoc plugins
+Not done
+
+## Status update
+
+- New model merged
+- Testing on JS internal libraries
+- Latex backend merged
+- Reference driver
+
+## Outstanding PR review
+
+## Next meeting
+
+[[2020-08-06|Dev meeting 2020-08-06]]
