@@ -2,7 +2,10 @@
 
 - @avsm to investigate odig issue on docs.mirage.io @jonludlam to take over
 
-Not done
+Build succeeds (with a few odoc failures)
+
+Results are: https://www.cl.cam.ac.uk/~jjl25/docs.mirage.io/html/
+
 - @jonludlam to find out status of dune build @doc supporting external libs
 
 Not done
