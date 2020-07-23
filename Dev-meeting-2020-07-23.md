@@ -19,6 +19,12 @@ Not done
 
 ## Outstanding PR review
 
+https://github.com/ocaml/odoc/pulls
+
+## 'Replacing Ocamldoc' milestone issue review
+
+https://github.com/ocaml/odoc/milestone/5
+
 ## Next meeting
 
 [[2020-08-06|Dev meeting 2020-08-06]]
