@@ -3,9 +3,10 @@ Dev meetings
 We have started with some small developer meetings, with public minutes, with the expectation that the members will change over time.
 
 Next meeting:
-- [[2020-07-23|Dev meeting 2020-07-23]]
+- [[2020-08-06|Dev meeting 2020-08-06]]
 
 Previous meetings
+- [[2020-07-23|Dev meeting 2020-07-23]]
 - [[2020-07-02|Dev meeting 2020-07-02]]
 - [[2020-06-16|Dev meeting 2020-06-16]]
 - [[2020-06-02|Dev meeting 2020-06-02]]
