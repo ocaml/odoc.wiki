@@ -3,6 +3,7 @@
 - @jonludlam
 - @avsm
 - @julow
+- @lpw25
 
 # Actions from previous meeting
 
