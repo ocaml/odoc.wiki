@@ -1,6 +1,6 @@
-# Attending
+## Attending
 
-# Previous actions
+## Previous actions
 
-# OCaml 2020 Workshop discussion
+## OCaml 2020 Workshop discussion
 
