@@ -1,5 +1,12 @@
 ## Attending
 
+- @jonludlam
+- @octachron
+- @Julow
+- @avsm
+- @lpw25
+- @drup
+
 ## Previous actions
 
 - @jonludlam to find out status of dune build @doc supporting external libs -- Not done
