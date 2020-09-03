@@ -54,5 +54,9 @@ Travis broke some time back, and rather than fix it we've decided to switch to o
 @lpw25: For robustness - most of the time the results of a functor application don't depend upon the argument, so allowing it to fail to be resolved means we are more robust to failures there.
 @jonludlam: I'll make it required for now, with a GH issue to track that it's something we'd like to allow again.
 
+## Next meeting:
+
+2020-09-17 at 10am UK time
+
 
 
