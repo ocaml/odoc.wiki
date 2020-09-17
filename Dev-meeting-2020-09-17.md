@@ -44,5 +44,18 @@ module type BBB = X with module Y.Z := Z2
 module AAA : BBB
 ```
 
+OCaml's expansion of `BBB`:
+
+```ocaml
+ module type BBB =
+      sig
+        module Y : sig end
+        module type Foo =
+          sig
+            module type A = sig type t module Z1 : sig val x : t end end
+            module type B = sig type t = int module Z1 = Z2.Z1 end
+          end
+      end
+```
 - intermediate expansions an issue for figuring out when a substitution has been made
 - simple tree 'mask' for `module type of` incorrect (difference between module type A and B above)
