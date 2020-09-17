@@ -4,6 +4,8 @@
 
 - @jonludlam
 - @trefis
+- @Julow
+- @Drup
 
 ## Previous actions
 
@@ -63,5 +65,34 @@ OCaml's expansion of `BBB`:
           end
       end
 ```
-- intermediate expansions an issue for figuring out when a substitution has been made
-- simple tree 'mask' for `module type of` incorrect (difference between module type A and B above)
+- intermediate expansions an issue for figuring out when a substitution has been made. We can't rely on a substitution happening in the
+  argument of a `module type of` expression to tell us that one has happened.
+
+- simple tree 'mask' for `module type of` incorrect (difference between module type A and B above). Need to allow module aliases too.
+
+## New PRs on LaTeX
+
+- @Drup to review
+
+## CLI commands
+
+PR merged - 'incomplete' in that there is more to do, though what there is is a useful basis for doing new commands.
+
+The more to do:
+
+- remove the combined commands. This is a longer term goal so we don't need to have releases of other tools (dune, odig) before we can use odoc.
+- html fragments? nobody really knows what it does! Need to either make it work properly or remove it entirely. Not used by dune or JS internally.
+
+Action: @jonludlam to ask Daniel whether this is being used in odig.
+
+## Comment parser
+
+- @trefis asked if the comment parser is still hand-written, which it is. It used to be a Menhir based parser but was replaced with a hand-written one. Altering this to add new syntax is a bit of a barrier, so putting the Menhir one back might be a useful step. There are many tests for the parser, so replacing it could be done with a degree of confidence. @trefis said he might have a go!
+
+## Parent/Child doc
+
+This is a blocker for the next release. The draft sketch proposal needs fleshing out with some examples. @jonludlam to drive this.
+
+
+
+
