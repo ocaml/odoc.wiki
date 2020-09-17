@@ -2,6 +2,9 @@
 
 ## Attending
 
+- @jonludlam
+- @trefis
+
 ## Previous actions
 
 - @jonludlam to find out status of dune build @doc supporting external libs -- Not done
@@ -9,6 +12,9 @@
 - @jonludlam to post on discuss about plans for replacing ocamldoc plugins -- Not done
 
 ## CI
+
+- need CI working in the short term, @Jules is going to do whatever is easiest to get either Travis or Ocaml-CI back up and running.
+- https://github.com/ocurrent/ocaml-ci/pull/244 is then less urgent
 
 ## Module type of issue
 
