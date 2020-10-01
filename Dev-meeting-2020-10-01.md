@@ -17,9 +17,9 @@
 
 ## CI
 
-### Warnings, Errors and Results
-
 ### Comment parser
+
+### Warnings, Errors and Results
 
 ## Parent/Child doc
 
