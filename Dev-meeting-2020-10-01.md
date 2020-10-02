@@ -3,6 +3,7 @@
 ## Attending
 
 - @jonludlam
+- @Julow
 
 ## Previous actions
 
@@ -17,7 +18,11 @@
 
 ## CI
 
+CI now largely working again, with the exception of the docs test (!) in ocaml-ci. The problem there is that the test is checking that `dune build @doc` succeeds, but dune can only drive odoc to build the docs within the dune project, and odoc therefore currently complains that it can't resolve and expand paths to system-installed libraries. @Julow is working on a fix for this.
+
 ### Comment parser
+
+One of the issues with the CI was that there exists a circular dependency between `mdx`, which requires `odoc` for its comment parser, and `odoc`, which requires `mdx` for its test suite.
 
 ### Warnings, Errors and Results
 
