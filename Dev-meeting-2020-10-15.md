@@ -4,6 +4,12 @@ Agenda
 Attending
 ---------
 
+- @jonludlam
+- @trefis
+- @octachron
+- @Drup
+- @lubegasimon
+- @Julow
 
 Previous actions
 ----------------
@@ -22,6 +28,10 @@ Status report
 * Work begun on parent/child work
 * Scopes need attention
 
+This is the question of what compilation\_units/pages will be in scope, and can be referred do unqualified in a reference. Currently we say that all modules in every package appearing in your dependencies (direct and indirect) are in scope and may be referred to. The plan to be able to refer to other packages via a `package-foo.bar` syntax is now trickier as 'package' as a concept has been removed from odoc. 
+
+@trefis and @jonludlam to have a discussion about this soon.
+
 CI
 --
 
@@ -36,11 +46,19 @@ CI
 - Travis very slow, but still had macOS / esy tests that ocaml-ci doesn't
 - ocaml-ci lightning quick
 - suggestion: Move as many tests as possible to ocaml-ci. What do we do with Travis? Is github actions a better solution?
+@trefis: we moved merlin to github actions and it was very fast. @Ulysse did the work so @Julow might be well placed to talk about it?
 
 ### Latex backend PRs
-- Need reviewers
+- Do the test one first, then the other is to be rebased.
 
 ### Extraction of comment parser library
+Let's extract out octavius into a separate library again.
+everyone: It's a good plan, let's do it!
+
+Next meeting
+------------
+
+Thursday 29th 1pm BST
 
 
 
