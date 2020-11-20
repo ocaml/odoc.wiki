@@ -19,7 +19,7 @@ Attending
 Presentation
 ------------
 
-@jonludlam gave a short presentation to set the scene
+@jonludlam gave a [short presentation](files/docs.ocaml.org_meeting.pdf) to set the scene 
 
 Demo
 ----
