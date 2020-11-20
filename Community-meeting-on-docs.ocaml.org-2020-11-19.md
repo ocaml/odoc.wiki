@@ -13,6 +13,7 @@ Attending
 - @Drup
 - @rjbou
 - @dra27
+- @talex5
 - @thomasblanc
 
 Presentation
