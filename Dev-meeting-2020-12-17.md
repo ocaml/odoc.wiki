@@ -44,7 +44,7 @@ See e.g. [http://hub2.cl.cam.ac.uk/packages/ocaml_base_compiler/4_11_1/index.htm
 
 - Parent/Child PR - need some improvements as pointed out by @Julow - specifically the `--child` CLI argument needs to take 'page-' prefixes to specify pages. For consistency we'll probably do the same for `--parent`
 
-- @Julow found and fixed a nasty subst error that was producing incorrect types for some modules - notably the [Monad](http://hub2.cl.cam.ac.uk/packages/base/v0_14_0/Base/Monad/module-type-S/index.html) module in Base (PR)[https://github.com/ocaml/odoc/pull/542]
+- @Julow found and fixed a nasty subst error that was producing incorrect types for some modules - notably the [Monad](http://hub2.cl.cam.ac.uk/packages/base/v0_14_0/Base/Monad/module-type-S/index.html) module in Base [PR](https://github.com/ocaml/odoc/pull/542)
 
 # Next meeting
 
