@@ -3,7 +3,7 @@ Dev meetings
 We have started with some small developer meetings, with public minutes, with the expectation that the members will change over time.
 
 Next meeting:
-- [[2020-12-03|Dev meeting 2020-12-03]]
+- [[2020-12-17|Dev meeting 2020-12-17]]
 
 Previous meetings
 - [[Community meeting on docs.ocaml.org 2020-11-19|Community meeting on docs.ocaml.org 2020-11-19]]
