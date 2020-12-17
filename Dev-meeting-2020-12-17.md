@@ -22,7 +22,7 @@ Preview site [here](http://hub2.cl.cam.ac.uk/packages/index.html)
 
 Currently the package pages are just the list of top-level modules exposed in the package and all of its sub-packages. How to separate this usefully?
 
-See e.g. [http://hub2.cl.cam.ac.uk/packages/ocaml_base_compiler/4_11_1/index.html] for an example of an awful page
+See e.g. [ocaml-base-compiler](http://hub2.cl.cam.ac.uk/packages/ocaml_base_compiler/4_11_1/index.html) for an example of an awful page
 
 ### Strategy of linking
 
