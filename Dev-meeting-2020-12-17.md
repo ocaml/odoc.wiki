@@ -32,10 +32,17 @@ See e.g. [ocaml-base-compiler](http://hub2.cl.cam.ac.uk/packages/ocaml_base_comp
 - We could do this by always generating the html under universes even for 'blessed' packages (meaning duplicate of ~15 gigs of html right now).
 - Advantage is that 'stable' packages don't alway point at older versions of ocaml/other libs
 
+@Drup: good idea - look up software heritage project https://www.softwareheritage.org/ - they might have some 
 ### Others
 
 - Need to enable escaping of references - so we don't have to have versions like '1_2_3_1' rather than '1.2.3-1'
 
+### Styling:
+
+- doc comments appear closer to the wrong thing than the right thing - vertical alignment
+- functions with labelled or many args look bad
+- module types with with with look bad
+- 
 ## Odoc
 
 - CI fixed (again!)
