@@ -3,6 +3,11 @@
 ## Attending
 
 - @jonludlam
+- @avsm
+- @lpw25
+- @lukem
+- @Octachron
+
 
 ## Performance improvements
 
