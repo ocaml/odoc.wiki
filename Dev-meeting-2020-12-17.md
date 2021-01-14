@@ -3,7 +3,8 @@
 ## Attending
 
 - @jonludlam
-
+- @lpw25
+- @Drup
 
 ## docs.ocaml.org
 
