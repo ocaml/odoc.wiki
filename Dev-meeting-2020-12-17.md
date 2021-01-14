@@ -24,6 +24,8 @@ Currently the package pages are just the list of top-level modules exposed in th
 
 See e.g. [ocaml-base-compiler](http://hub2.cl.cam.ac.uk/packages/ocaml_base_compiler/4_11_1/index.html) for an example of an awful page
 
+Agreed approach: List the modules in cma/cmxa files to categorise modules into different libraries
+
 ### Strategy of linking
 
 - We wanted to have stable links
