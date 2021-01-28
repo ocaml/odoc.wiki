@@ -4,6 +4,12 @@
 
 - @jonludlam
 
+## Support statement
+
+Big discussion last meeting was on the need for a small support statement.
+- Draft PR here: https://github.com/ocaml/odoc/pull/571
+- Omissions - do we want to fix them all? specifically, embedded html tags?
+
 ## Beta release requirements
 
 - none now? odig fixed
@@ -16,8 +22,4 @@
 
 - Suggestion: define concrete syntax for passing string to mdx (e.g. 'env=e1' or 'version>=4.06') then defer entirely to mdx
 
-## Support statement
-
-- https://github.com/ocaml/odoc/pull/571
-- Omissions - do we want to fix them all? specifically, embedded html tags?
  
