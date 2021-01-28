@@ -30,6 +30,8 @@ CI for dune/ocaml (odoc configure flag)/odig
 
 - there is a desire for showcase docs to demonstrate what odoc can do now. Suggested projects: yaml and tyxml
 
+- mdx -> ocaml-doc org and octavius (or odoc's parser) too
+
 ## Mdx and "Extract code blocks by id" PR
 
 - Suggestion: define concrete syntax for passing string to mdx (e.g. 'env=e1' or 'version>=4.06') then defer entirely to mdx
