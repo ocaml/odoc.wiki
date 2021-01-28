@@ -19,5 +19,5 @@
 ## Support statement
 
 - https://github.com/ocaml/odoc/pull/571
-
+- Omissions - do we want to fix them all? specifically, embedded html tags?
  
