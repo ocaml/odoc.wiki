@@ -6,18 +6,18 @@
 
 ## Beta release requirements
 
--- none now? odig fixed
+- none now? odig fixed
 
 ## 2.0 release
 
--- issues marked on github, migrating some from 'replace ocamldoc' milestone.
+- issues marked on github, migrating some from 'replace ocamldoc' milestone.
 
 ## Mdx and "Extract code blocks by id" PR
 
--- Suggestion: define concrete syntax for passing string to mdx (e.g. 'env=e1' or 'version>=4.06') then defer entirely to mdx
+- Suggestion: define concrete syntax for passing string to mdx (e.g. 'env=e1' or 'version>=4.06') then defer entirely to mdx
 
 ## Support statement
 
--- https://github.com/ocaml/odoc/pull/571
+- https://github.com/ocaml/odoc/pull/571
 
  
