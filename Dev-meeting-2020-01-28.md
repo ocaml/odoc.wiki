@@ -8,6 +8,8 @@
 - @lpw25
 - @lubegasimon
 - @Octachron
+- @Julow
+- @Drup
 
 ## Support statement
 
@@ -26,9 +28,13 @@ Big discussion last meeting was on the need for a small support statement.
 - issues marked on github, migrating some from 'replace ocamldoc' milestone.
 CI for dune/ocaml (odoc configure flag)/odig
 
+- there is a desire for showcase docs to demonstrate what odoc can do now. Suggested projects: yaml and tyxml
+
 ## Mdx and "Extract code blocks by id" PR
 
 - Suggestion: define concrete syntax for passing string to mdx (e.g. 'env=e1' or 'version>=4.06') then defer entirely to mdx
 
-- showcase docs: yaml and tyxml
+## Showcase docs for the 2.0 release
+
+
  
