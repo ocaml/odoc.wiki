@@ -3,9 +3,11 @@ Dev meetings
 We have started with some small developer meetings, with public minutes, with the expectation that the members will change over time.
 
 Next meeting:
-- [[2021-04-08|Dev meeting 2021-04-08]]
+- [[2021-05-06|Dev meeting 2021-05-06]]
 
 Previous meetings
+- [[2021-04-22|Dev-meeting-2021-04-21]]
+- [[2021-04-08|Dev meeting 2021-04-08]]
 - [[2021-03-25|Dev meeting 2021-03-25]]
 - [[2021-03-11|Dev meeting 2021-03-11]]
 - [[2021-02-25|Dev meeting 2021-02-25]]
