@@ -8,7 +8,6 @@ Probable
 
 Possible
 - [Markdown output](https://github.com/ocaml/odoc/issues/709)
-- Query tool?
 
 ## 2.2
 - [Adding source code with links](https://github.com/ocaml/odoc/issues/566)
