@@ -5,8 +5,6 @@ Probable
 - [Better layout of long module types / types](https://github.com/ocaml/odoc/issues/565)
 - Integration with dune (work to be done in dune rather than odoc - support work may be required)
 - [Inlining expansions](https://github.com/ocaml/odoc/issues/564)
-
-Possible
 - [Markdown output](https://github.com/ocaml/odoc/issues/709)
 
 ## 2.2
