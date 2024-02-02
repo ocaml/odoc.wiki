@@ -1,11 +1,15 @@
 Dev meetings
 ------------
-We have started with some small developer meetings, with public minutes, with the expectation that the members will change over time.
 
-Next meeting:
+### Recent notes
+
+Most recent dev meetings have notes taken on hackmd. Note that you will need to be logged in to hackmd to view them.
+
+https://hackmd.io/WgTSaqlrRoqAlEGLsDcXsA
+
+### Old meeting notes
+
 - [[2021-05-06|Dev meeting 2021-05-06]]
-
-Previous meetings
 - [[2021-04-22|Dev-meeting-2021-04-22]]
 - [[2021-04-08|Dev meeting 2021-04-08]]
 - [[2021-03-25|Dev meeting 2021-03-25]]
