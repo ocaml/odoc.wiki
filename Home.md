@@ -5,10 +5,11 @@ Dev meetings are held every 2 weeks on Wednesday afternoons, 3pm London, 4pm Par
 https://us06web.zoom.us/j/7989424717?pwd=LzlUdWVTN3dlcWpHYlVTNjJyc01EZz09
 
 Next meeting:
-- [[2026-05-20]]
+- [[2026-06-03]]
 
 ### Meeting notes
 
+- [[2026-05-20]]
 - [[2026-05-06]]
 - [[2026-04-23]] - note Thursday at 11:30 BST
 - [[2026-04-08]]
