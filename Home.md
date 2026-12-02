@@ -2,13 +2,14 @@ Dev meetings
 ------------
 
 Dev meetings are held every 2 weeks on Wednesday afternoons, 3pm London, 4pm Paris:
-https://us06web.zoom.us/j/7989424717?pwd=LzlUdWVTN3dlcWpHYlVTNjJyc01EZz09
+https://meet.google.com/bep-yzih-trt
 
 Next meeting:
-- [[2026-11-04]]
+- [[2026-12-02]]
 
 ### Meeting notes
 
+- [[2026-11-04]]
 - [[2026-10-21]]
 - [[2026-10-07]]
 - [[2026-09-23]]
