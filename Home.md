@@ -5,10 +5,11 @@ Dev meetings are held every 2 weeks on Wednesday afternoons, 3pm London, 4pm Par
 https://meet.google.com/bep-yzih-trt
 
 Next meeting:
-- [[2026-12-02]]
+- [[2026-12-16]]
 
 ### Meeting notes
 
+- [[2026-12-02]]
 - [[2026-11-04]]
 - [[2026-10-21]]
 - [[2026-10-07]]
